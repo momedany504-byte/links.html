@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملذّة | Malazza - روابط التواصل</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Lalezar&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: #142744;
+            color: #FDF6E3;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 28px 16px;
+        }
+        .card {
+            width: 100%;
+            max-width: 420px;
+            background: #192D4E;
+            border: 1px solid rgba(253, 246, 227, 0.14);
+            border-top: 5px solid #E53322;
+            border-radius: 24px;
+            padding: 32px 22px 26px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+        }
+        .logo-box {
+            width: 150px;
+            height: 70px;
+            margin: 0 auto 14px;
+            border-radius: 14px;
+            overflow: hidden;
+            background: #0F1A2C;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+        }
+        .logo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 48%;
+            transform: scale(1.65);
+        }
+        h1 {
+            font-family: 'Lalezar', 'Cairo', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 400;
+            letter-spacing: 0.4px;
+            margin-bottom: 4px;
+        }
+        h1 span { color: #E53322; }
+        .sub {
+            font-size: 0.88rem;
+            color: #D4DCE8;
+            margin-bottom: 24px;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 18px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.96rem;
+            color: #FDF6E3;
+            background: #142744;
+            border: 1.5px solid rgba(253, 246, 227, 0.16);
+            transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+        }
+        .link-btn i { font-size: 1.2rem; }
+        .link-btn:hover { transform: translateY(-2px); border-color: #E53322; }
+        .link-btn.wa { background: #16A34A; border-color: #16A34A; color: #FFFFFF; }
+        .link-btn.site { background: #E53322; border-color: #E53322; color: #FDF6E3; }
+        .link-btn.ig:hover { background: #C13584; border-color: #C13584; }
+        .link-btn.fb:hover { background: #1877F2; border-color: #1877F2; }
+        .link-btn.tt:hover { background: #000000; border-color: #000000; }
+        .link-btn.yt:hover { background: #FF0000; border-color: #FF0000; }
+        .foot {
+            margin-top: 22px;
+            font-size: 0.78rem;
+            color: #93A4BE;
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <div class="logo-box">
+            <img src="./images/brand-logo.jpeg" alt="ملذّة - Malazza">
+        </div>
+        <h1>كل ما <span>لذ</span> وطاب</h1>
+        <p class="sub">تواصل معنا أو تابعنا على جميع منصاتنا</p>
+
+        <div class="links">
+            <a class="link-btn wa" href="https://wa.me/201033212555" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>تواصل عبر واتساب</span>
+            </a>
+            <a class="link-btn site" href="./index.html">
+                <i class="fa-solid fa-globe"></i>
+                <span>تصفح موقع ملذّة والتتبيلات</span>
+            </a>
+            <a class="link-btn ig" href="https://www.instagram.com/malazza.market?dmpr=ZWR1NGNsMWZidmZ4" target="_blank" rel="noopener">
+                <i class="fa-brands fa-instagram"></i>
+                <span>إنستجرام @malazza.market</span>
+            </a>
+            <a class="link-btn fb" href="https://www.facebook.com/profile.php?id=61596813617881&mibextid=wwXIfr" target="_blank" rel="noopener">
+                <i class="fa-brands fa-facebook-f"></i>
+                <span>صفحة فيسبوك</span>
+            </a>
+            <a class="link-btn tt" href="https://www.tiktok.com/@malazza.market?_r=1&_t=ZS-9CDPTMSdLPh" target="_blank" rel="noopener">
+                <i class="fa-brands fa-tiktok"></i>
+                <span>تيك توك @malazza.market</span>
+            </a>
+            <a class="link-btn yt" href="https://youtube.com/@malazza.market?si=e58seVCdVubj2-ia" target="_blank" rel="noopener">
+                <i class="fa-brands fa-youtube"></i>
+                <span>قناة يوتيوب</span>
+            </a>
+        </div>
+
+        <p class="foot">© 2026 ملذّة (Malazza)</p>
+    </main>
+</body>
+</html>
