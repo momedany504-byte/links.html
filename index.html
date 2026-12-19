@@ -18,7 +18,6 @@
             --cream: #FDF6E3;
             --muted: #A9B8CE;
             --line: rgba(253, 246, 227, 0.12);
-            --green: #16A34A;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -27,7 +26,7 @@
             font-family: 'Cairo', sans-serif;
             background-color: var(--navy-deep);
             background-image:
-                radial-gradient(circle at 18% 12%, rgba(229, 51, 34, 0.22) 0%, transparent 42%),
+                radial-gradient(circle at 18% 12%, rgba(229, 51, 34, 0.18) 0%, transparent 42%),
                 radial-gradient(circle at 85% 88%, rgba(20, 39, 68, 0.95) 0%, transparent 50%),
                 radial-gradient(circle at 50% 0%, #1B3358 0%, var(--navy-deep) 68%);
             color: var(--cream);
@@ -42,28 +41,17 @@
             position: relative;
         }
 
-        /* Subtle background dot grid */
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            background-image: radial-gradient(rgba(253, 246, 227, 0.05) 1px, transparent 1px);
-            background-size: 24px 24px;
-            pointer-events: none;
-            z-index: 0;
-        }
-
         .container {
             position: relative;
             z-index: 1;
             width: 100%;
             max-width: 430px;
-            animation: cardEnter 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+            animation: cardEnter 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
         }
 
         @keyframes cardEnter {
-            from { opacity: 0; transform: translateY(18px) scale(0.98); }
-            to { opacity: 1; transform: translateY(0) scale(1); }
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
         .card {
@@ -71,68 +59,52 @@
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
             border: 1px solid var(--line);
-            border-radius: 30px;
-            padding: 34px 22px 26px;
+            border-radius: 28px;
+            padding: 32px 22px 24px;
             box-shadow:
-                0 28px 70px rgba(0, 0, 0, 0.48),
-                inset 0 1px 0 rgba(253, 246, 227, 0.16);
+                0 24px 60px rgba(0, 0, 0, 0.45),
+                inset 0 1px 0 rgba(253, 246, 227, 0.14);
             text-align: center;
             position: relative;
             overflow: hidden;
         }
 
-        /* Accent top bar */
         .card::before {
             content: '';
             position: absolute;
             top: 0;
             left: 50%;
             transform: translateX(-50%);
-            width: 120px;
+            width: 110px;
             height: 4px;
             border-radius: 0 0 99px 99px;
-            background: linear-gradient(90deg, transparent, var(--red), transparent);
+            background: var(--red);
         }
 
         .brand-header {
-            margin-bottom: 24px;
+            margin-bottom: 22px;
         }
 
         .logo-frame {
-            width: 168px;
-            height: 82px;
-            margin: 0 auto 14px;
-            border-radius: 18px;
+            width: 148px;
+            height: 148px;
+            margin: 0 auto 12px;
+            border-radius: 26px;
             overflow: hidden;
-            background: #0B1526;
-            border: 1.5px solid rgba(253, 246, 227, 0.14);
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+            background: #0F1A2C;
+            border: 1.5px solid rgba(253, 246, 227, 0.12);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36);
             display: flex;
             align-items: center;
             justify-content: center;
+            padding: 6px;
         }
 
         .logo-frame img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
-            object-position: center 48%;
-            transform: scale(1.62);
+            object-fit: contain;
             display: block;
-        }
-
-        .slogan-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 4px 14px;
-            border-radius: 99px;
-            background: rgba(229, 51, 34, 0.14);
-            border: 1px solid rgba(229, 51, 34, 0.35);
-            color: #FF8E82;
-            font-size: 0.78rem;
-            font-weight: 800;
-            margin-bottom: 10px;
         }
 
         h1 {
@@ -153,7 +125,6 @@
             font-weight: 600;
         }
 
-        /* Primary CTA buttons */
         .primary-actions {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -177,13 +148,13 @@
 
         .cta-btn i { font-size: 1.35rem; }
 
-        .cta-btn:hover { transform: translateY(-3px); filter: brightness(1.06); }
+        .cta-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
         .cta-btn:active { transform: scale(0.97); }
 
         .cta-wa {
             background: linear-gradient(135deg, #22C55E 0%, #15803D 100%);
             color: #FFFFFF;
-            box-shadow: 0 10px 24px rgba(22, 163, 74, 0.32);
+            box-shadow: 0 10px 24px rgba(22, 163, 74, 0.28);
         }
 
         .cta-site {
@@ -196,7 +167,7 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             color: var(--muted);
             font-size: 0.76rem;
             font-weight: 700;
@@ -209,7 +180,6 @@
             background: var(--line);
         }
 
-        /* Social list buttons */
         .social-list {
             display: flex;
             flex-direction: column;
@@ -289,8 +259,8 @@
         }
 
         .footer {
-            margin-top: 22px;
-            padding-top: 16px;
+            margin-top: 20px;
+            padding-top: 14px;
             border-top: 1px dashed var(--line);
             display: flex;
             align-items: center;
@@ -309,7 +279,8 @@
         }
 
         @media (max-width: 380px) {
-            .card { padding: 28px 16px 22px; }
+            .card { padding: 26px 16px 20px; }
+            .logo-frame { width: 132px; height: 132px; }
             .primary-actions { grid-template-columns: 1fr; }
             .cta-btn { flex-direction: row; padding: 13px 16px; }
         }
@@ -321,10 +292,6 @@
             <header class="brand-header">
                 <div class="logo-frame">
                     <img src="./brand-logo.jpeg" alt="ملذّة - Malazza">
-                </div>
-                <div class="slogan-pill">
-                    <i class="fa-solid fa-fire-flame-curved"></i>
-                    <span>دجاج متبل جاهز للطهي</span>
                 </div>
                 <h1>كل ما <span>لذ</span> وطاب</h1>
                 <p class="subtitle">كل طرق التواصل معنا ومتابعتنا في مكان واحد</p>
